@@ -4,6 +4,8 @@ Welcome to the Pilot Logbook wiki!
 
 Pilot Logbook is an [ownCloud](https://owncloud.org/) app that pilots can use to log their flight time. It is a digital reproduction of ASA's Standard Pilot Log. Currently the app allows you to log flights, edit them, and view the complete log. Future versions will include more exciting features such as exporting the log to various formats and generating reports.
 
+[[images/flightLog.png]]
+
 ## Features
 
 Pilot Logbook is functional, but so far only basic features have been implemented. The app lets you:
