@@ -1,4 +1,4 @@
-# Pilot Logbook
+w# Pilot Logbook
 
 Welcome to the Pilot Logbook wiki!
 
@@ -13,7 +13,7 @@ Pilot Logbook is functional, but so far only basic features have been implemente
  * View logged flights
  * Edit and delete logged flights
  
-Version 1.0 will recreate all of the features of the classic paper log book, with subsequent releases containing improvements that can only be realized digitally. See the [road map](../Roadmap) for more details.
+Version 1.0 will recreate all of the features of the classic paper log book, with subsequent releases containing improvements that can only be realized digitally. See the [road map](../wiki/Roadmap) for more details.
 
 ## System Requirements
 
